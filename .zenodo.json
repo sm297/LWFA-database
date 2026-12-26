@@ -1,0 +1,33 @@
+{
+  "title": "LWFA experiment database",
+  "upload_type": "dataset",
+  "description": "<p>Published laser wakefield accelerator experiments: laser and plasma parameters alongside the electron beams and betatron or gamma-ray sources they produced. 586 records from 266 papers, 2004 to 2026.</p><p>This is a work in progress. Hand-entered records come from the database behind S.P.D. Mangles, arXiv:1705.10588. The rest were extracted from the full text of papers with a large language model and have not yet been individually reviewed. About half the papers found in the literature search are not yet included. Check the original paper before relying on a value.</p><p>Explore the data at <a href=\"https://sm297.github.io/LWFA-database/\">sm297.github.io/LWFA-database</a>.</p>",
+  "creators": [
+    {
+      "name": "Mangles, Stuart P. D.",
+      "affiliation": "Imperial College London",
+      "orcid": "0000-0003-2443-4201"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "laser wakefield acceleration",
+    "plasma accelerators",
+    "laser-plasma interaction",
+    "electron beams",
+    "betatron radiation",
+    "high-power lasers"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5170/CERN-2016-001.289",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "arXiv:1705.10588",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}

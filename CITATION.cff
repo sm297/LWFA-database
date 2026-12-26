@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this database, please cite it as below.
+type: dataset
+title: LWFA experiment database
+abstract: "Published laser wakefield accelerator experiments: laser and plasma parameters alongside the electron beams and betatron or gamma-ray sources they produced. 586 records from 266 papers, 2004 to 2026."
+authors:
+  - family-names: Mangles
+    given-names: Stuart P. D.
+    affiliation: Imperial College London
+    orcid: https://orcid.org/0000-0003-2443-4201
+license: CC-BY-4.0
+url: https://sm297.github.io/LWFA-database/
+repository-code: https://github.com/sm297/LWFA-database
+keywords:
+  - laser wakefield acceleration
+  - plasma accelerators
+  - laser-plasma interaction
+  - electron beams
+  - betatron radiation
+  - high-power lasers
