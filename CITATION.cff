@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: If you use this database, please cite it as below.
 type: dataset
 title: LWFA experiment database
-abstract: "Published laser wakefield accelerator experiments: laser and plasma parameters alongside the electron beams and betatron or gamma-ray sources they produced. 586 records from 266 papers, 2004 to 2026."
+abstract: "Published laser wakefield accelerator experiments: laser and plasma parameters alongside the electron beams and betatron or gamma-ray sources they produced. 621 records from 283 papers, 2004 to 2026."
 authors:
   - family-names: Mangles
     given-names: Stuart P. D.

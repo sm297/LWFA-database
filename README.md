@@ -1,6 +1,6 @@
 # LWFA experiment database
 
-An interactive database of published laser wakefield accelerator experiments: 586 records from 266 papers, 2004-2026.
+An interactive database of published laser wakefield accelerator experiments: 621 records from 283 papers, 2004-2026.
 
 - `index.html` is the website. GitHub Pages serves it from the top level of this repository.
 - `plotly.min.js` is the plotting library the site needs. Keep it next to `index.html`.
@@ -21,7 +21,7 @@ This DOI covers all versions and leads to the newest one. To cite version 3.0 ex
 Each row is one record; a paper can have several, sharing a `paper_id`. Units are in the column names (`n_e_cm3`, `E_e_MeV`, `tau_fs`). Empty cells mean the value was not recorded.
 
 - `source`: `v1 manual` was entered by hand, `v3 extracted` came from a language model.
-- `preferred`: `False` marks extracted duplicates of papers already entered by hand.
+- `preferred`: `False` marks extracted duplicates of papers, or of individual shots, already entered by hand.
 - `is_headline`: the main result of the paper.
 - `value_type`: whether the paper reports a best shot, a typical value or a range.
 - `quote_check`: whether every supporting quote was found word for word in the paper (`found` or `some_not_found`). Empty for hand-entered records and a few extracted ones with no quote.
